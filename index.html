@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Task Manager</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="container">
+        <header>
+            <h1>My Task Manager</h1>
+            <p>Organize your work. Achieve your goals.</p>
+        </header>
+
+        <section id="authSection" class="auth-box">
+            <h2>Welcome!</h2>
+
+            <input type="text" id="username" placeholder="Username">
+            <input type="email" id="authEmail" placeholder="Email">
+            <input type="password" id="authPassword" placeholder="Password">
+
+            <div class="auth-buttons">
+                <button onclick="register()">Sign Up</button>
+                <button onclick="login()">Login</button>
+            </div>
+
+            <p id="authMessage"></p>
+        </section>
+
+        <section id="taskSection" class="task-box" hidden>
+            <div class="task-header">
+                <h2>My Tasks</h2>
+                <button onclick="logout()">Logout</button>
+            </div>
+
+            <form id="taskForm">
+                <input type="text" id="taskTitle" placeholder="Enter task title" required>
+                <textarea id="taskDescription" placeholder="Enter task description"></textarea>
+
+                <select id="taskStatus">
+                    <option value="Pending">Pending</option>
+                    <option value="In Progress">In Progress</option>
+                    <option value="Completed">Completed</option>
+                </select>
+
+                <button type="submit">Add Task</button>
+            </form>
+
+            <div id="taskList"></div>
+        </section>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
